@@ -59,12 +59,12 @@ Multi-service .NET platform for real-time financial transaction monitoring: REST
 
 ## Open-Source Snippets
 
-| Repo | Topic | ★ |
-|---|---|---|
-| [Socket_Send_Receive_Example](https://github.com/berkarat/Socket_Send_Receive_Example) | TCP/IP socket programming in C# | 3 |
-| [Logger](https://github.com/berkarat/Logger) | Lightweight file-based logging | 2 |
-| [BackgroundWorker_Example](https://github.com/berkarat/BackgroundWorker_Example) | BackgroundWorker pattern with stopwatch demo | 2 |
-| [AES256-SHA_Encrypt_Decrypt](https://github.com/berkarat/AES256-SHA_Encrypt_Decrypt) | AES-256 + SHA encryption helper | 1 |
+| Repo | Topic |
+|---|---|
+| [Socket_Send_Receive_Example](https://github.com/berkarat/Socket_Send_Receive_Example) | TCP/IP socket programming in C# |
+| [Logger](https://github.com/berkarat/Logger) | Lightweight file-based logging |
+| [BackgroundWorker_Example](https://github.com/berkarat/BackgroundWorker_Example) | BackgroundWorker pattern with stopwatch demo |
+| [AES256-SHA_Encrypt_Decrypt](https://github.com/berkarat/AES256-SHA_Encrypt_Decrypt) | AES-256 + SHA encryption helper |
 
 ---
 
