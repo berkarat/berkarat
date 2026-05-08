@@ -41,7 +41,7 @@
 ## Featured Projects
 
 ### [Portlite](https://github.com/berkarat/Portlite) &nbsp;·&nbsp; Personal Investment Dashboard
-Real-time portfolio dashboard that mirrors a Midas brokerage account. Live prices, daily snapshot persistence, AI-powered portfolio analysis, news feed scoped to held symbols, drag-and-drop position reordering, and benchmark comparison vs SPY.
+Real-time portfolio dashboard for tracking US equities. Live prices, daily snapshot persistence, AI-powered portfolio analysis, company news feed scoped to held symbols, drag-and-drop position reordering, and benchmark comparison vs SPY.
 
 `.NET 8` · `Blazor WASM` · `EF Core 8` · `Azure SQL` · `Azure AI Foundry (GPT-4o-mini)` · `Finnhub` · `Radzen.Blazor`
 
